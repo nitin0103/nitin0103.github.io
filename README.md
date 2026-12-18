@@ -1,4 +1,4 @@
-# Nitin Kailas Munde — Portfolio
+# Nitin Munde — Portfolio
 
 A responsive static portfolio for GitHub Pages.
 
